@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1c2c">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Услуги, филиалы и опыт РЦШ ПВАСС в сфере промышленной безопасности Казахстана.">
+  <title>РЦШ ПВАСС — промышленная безопасность</title>
+  <link rel="icon" href="assets/centrspas.png">
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="ui.js"></script><script defer src="branches.js"></script><script defer src="facts.js"></script><script defer src="site.js"></script>
+  <script defer src="motion.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content" data-t="skip">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap navrow">
+      <a class="brand" href="#top"><img src="assets/centrspas.png" alt="" width="45" height="45"><span><strong data-t="code"></strong><small data-t="country"></small></span></a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav"><span class="hamb" aria-hidden="true"></span><span data-t="menu"></span></button>
+      <nav id="nav"><a href="#services" data-t="services"></a><a href="#branches" data-t="branches"></a><a href="#clients" data-t="clients"></a><a href="#about" data-t="about"></a><a class="nav-contact" href="#contacts" data-t="contacts"></a></nav>
+      <div class="languages" role="group"><button type="button" data-lang="kk" lang="kk" aria-label="Қазақша">ҚАЗ</button><button type="button" data-lang="ru" lang="ru" aria-label="Русский">РУС</button><button type="button" data-lang="en" lang="en" aria-label="English">ENG</button></div>
+    </div>
+  </header>
+  <main id="content">
+    <div class="front">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow light"><i></i><span data-t="topic"></span></div>
+            <h1 id="hero-title" data-t="heading"></h1>
+            <p data-t="intro"></p>
+            <div class="actions"><a class="button amber" href="#catalog" data-t="choose"></a><a class="button glass" href="#branches" data-t="find"></a></div>
+          </div>
+        </div>
+      </section>
+      <section class="figures">
+        <div class="wrap stats-group">
+          <div class="stat-heading"><h2 data-t="scale"></h2><a id="metric-note" class="small-link"></a></div>
+          <div id="metrics"></div>
+        </div>
+      </section>
+    </div>
+    <section id="services" class="section">
+      <div class="wrap">
+        <div class="section-head split-head"><h2 data-t="serviceTitle"></h2><p data-t="serviceIntro"></p></div>
+        <div class="sector-grid">
+          <a class="sector-card sector-mining" href="#catalog" data-sector="mining">
+            <span class="sector-visual"><img src="assets/mine-rescue.webp" width="1100" height="619" alt="" loading="lazy"></span>
+            <span class="sector-shutter" aria-hidden="true"></span>
+            <span class="sector-copy"><strong data-t="mining"></strong><span data-t="miningIntro"></span><span class="sector-action" data-t="sectorServices"></span></span>
+          </a>
+          <a class="sector-card sector-oil" href="#catalog" data-sector="oil">
+            <span class="sector-visual"><img src="assets/oilfield.webp" width="1280" height="720" alt="" loading="lazy"></span>
+            <span class="sector-shutter" aria-hidden="true"></span>
+            <span class="sector-copy"><strong data-t="oil"></strong><span data-t="oilIntro"></span><span class="sector-action" data-t="sectorServices"></span></span>
+          </a>
+        </div>
+        <div id="catalog" class="catalog" tabindex="-1">
+          <div class="catalog-head"><h3 data-t="catalogTitle"></h3><div id="service-filters" class="tabs" role="group"></div></div>
+          <div id="services-list"></div>
+        </div>
+      </div>
+    </section>
+    <section id="branches" class="branch-section section">
+      <div class="wrap branch-grid">
+        <div class="branch-intro">
+          <h2 data-t="locations"></h2><p data-t="locationIntro"></p>
+          <div class="branch-search">
+            <label for="query" data-t="search"></label>
+            <div class="search-field"><span class="search-icon" aria-hidden="true"></span><input type="search" id="query" autocomplete="off" spellcheck="false"></div>
+            <div id="branch-filters" class="branch-filters" role="group"></div>
+          </div>
+        </div>
+        <div class="directory" tabindex="-1">
+          <div class="dir-summary"><h3 data-t="branches"></h3><span id="result-count" role="status" aria-live="polite"></span></div>
+          <div id="branch-list"></div>
+        </div>
+      </div>
+    </section>
+    <section id="clients" class="section">
+      <div class="wrap">
+        <div class="section-head split-head"><h2 data-t="clients"></h2><div><p data-t="clientIntro"></p><a class="text-link partner-jump" href="#partner">Wild Well Control</a></div></div>
+        <div id="client-list"></div>
+        <article id="partner">
+          <figure class="partner-photo"><img src="assets/rescue-equipment.webp" loading="lazy" width="1100" height="619" data-alt="equipmentAlt" alt=""><figcaption data-t="illustrativePhoto"></figcaption></figure>
+          <div class="partner-copy">
+            <div class="eyebrow light"><i></i><span data-t="partnerLabel"></span></div>
+            <h3>Wild Well Control</h3>
+            <p id="partner-title"></p><p id="partner-body"></p>
+            <a class="text-link light-link" id="partner-source" data-t="read"></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="history-section section">
+      <div class="wrap history-grid">
+        <div><h2 data-t="history"></h2><p class="official-name" data-t="company"></p></div>
+        <div id="timeline"></div>
+      </div>
+    </section>
+    <section id="contacts" class="contact-section section">
+      <div class="wrap">
+        <h2 data-t="reach"></h2>
+        <div class="contact-grid">
+          <div><span data-t="office"></span><a href="tel:+77272670105">+7 (727) 267-01-05</a></div>
+          <div><span data-t="mail"></span><a href="mailto:ca@centrspas.kz">ca@centrspas.kz</a></div>
+          <div><span data-t="country"></span><p data-t="address"></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footrow"><a href="#top" class="footbrand"><img src="assets/centrspas.png" width="30" height="30" alt=""><strong data-t="code"></strong></a><span data-t="project"></span></div>
+      <details class="credits"><summary data-t="sources"></summary><p data-t="sourceLang"></p><div id="source-list"></div><p data-t="illustration"></p></details>
+    </div>
+  </footer>
+  <noscript><p>Для каталога включите JavaScript. РЦШ ПВАСС · <a href="mailto:ca@centrspas.kz">ca@centrspas.kz</a> · <a href="tel:+77272670105">+7 (727) 267-01-05</a>.</p></noscript>
+</body></html>
